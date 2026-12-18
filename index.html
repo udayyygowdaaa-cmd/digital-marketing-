@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social media tips 2027</title>
+<meta name="claude:search" content="An illustrated article with 10 social media marketing tips for growing a brand in 2027. Each tip has its full text beside a custom diagram covering audience, content, Reels, branding, hashtags, engagement, influencers, ads, analytics and trends. Read-only guide, also known as a social media strategy checklist.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: wide editorial column, each tip is a two-up row (diagram | text) that alternates sides and stacks on phones. */
+:root {
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --ink: #101B33;
+  --muted: #55617A;
+  --line: #DCE2EC;
+  --accent: #1F5BFF;
+  --accent-soft: #E3EBFF;
+  --hi: #FFC53D;
+  --hi-soft: #FFF1CC;
+  --ok: #12A36B;
+  --on-accent: #FFFFFF;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1220; --surface: #151D31; --ink: #EDF1FA; --muted: #9AA6BF; --line: #27324B;
+    --accent: #6E94FF; --accent-soft: #1B2850; --hi: #FFC53D; --hi-soft: #3A3215; --ok: #3DD598;
+    --on-accent: #0C1220; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C1220; --surface: #151D31; --ink: #EDF1FA; --muted: #9AA6BF; --line: #27324B;
+  --accent: #6E94FF; --accent-soft: #1B2850; --hi: #FFC53D; --hi-soft: #3A3215; --ok: #3DD598;
+  --on-accent: #0C1220; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 400 16px/1.65 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+h1, h2 { font-family: var(--font-display); text-wrap: balance; line-height: 1.12; margin: 0; letter-spacing: -0.01em; }
+p { margin: 0 0 1em; max-width: 62ch; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--hi); outline-offset: 3px; border-radius: 4px; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 56px 40px; align-items: center; }
+.eyebrow { font: 600 12px/1 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 16px; }
+h1 { font-size: clamp(2rem, 5.4vw, 3.4rem); font-weight: 700; margin-bottom: 24px; }
+h1 em { font-style: normal; background: linear-gradient(transparent 62%, var(--hi) 62%); padding: 0 .08em; }
+.hero p { color: var(--muted); font-size: 1.0625rem; }
+.hero p:last-child { color: var(--ink); font-weight: 500; margin: 0; }
+.hero-art { width: 100%; max-width: 460px; justify-self: center; }
+@media (min-width: 860px) { .hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; } }
+
+/* Contents */
+.toc { padding-block: 8px 24px; }
+.toc h2 { font-size: 0.8125rem; font-family: var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 14px; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.toc a { display: flex; gap: 10px; align-items: baseline; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 0.9rem; line-height: 1.35; font-weight: 500; }
+.toc a:hover { border-color: var(--accent); }
+.toc b { font: 700 0.9rem var(--font-display); color: var(--accent); min-width: 1.4em; font-variant-numeric: tabular-nums; }
+
+/* Tips */
+.tip { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 52px; border-top: 1px solid var(--line); align-items: center; scroll-margin-top: 8px; }
+.tip > * { min-width: 0; }
+.tip h2 { font-size: clamp(1.45rem, 3.2vw, 2rem); font-weight: 700; margin-bottom: 18px; display: flex; gap: 14px; align-items: baseline; }
+.num { font-family: var(--font-display); color: var(--accent); font-size: 1.15em; min-width: 1.5ch; font-variant-numeric: tabular-nums; }
+.copy p { color: var(--ink); }
+.copy ul { list-style: none; padding: 0; margin: 0 0 1.1em; display: grid; gap: 6px; max-width: 62ch; }
+.copy li { position: relative; padding-left: 22px; }
+.copy li::before { content: ""; position: absolute; left: 2px; top: 0.62em; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+.copy .lead { color: var(--muted); margin-bottom: 0.5em; }
+.note { background: var(--hi-soft); border-radius: 10px; padding: 12px 16px; max-width: 62ch; margin: 0; }
+.note b { font-family: var(--font-display); }
+.copy ul.chips { display: flex; flex-wrap: wrap; gap: 8px; max-width: none; }
+.copy .chips li { padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 0.9rem; }
+.copy .chips li::before { display: none; }
+figure.fig { margin: 0; }
+.fig svg { display: block; width: 100%; height: auto; border-radius: 16px; }
+@media (min-width: 860px) {
+  .tip { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; }
+  .tip:nth-of-type(even) figure { order: 2; }
+}
+
+/* SVG palette, all from tokens */
+.f-surface { fill: var(--surface); } .f-acc { fill: var(--accent); } .f-accs { fill: var(--accent-soft); }
+.f-hi { fill: var(--hi); } .f-ink { fill: var(--ink); } .f-line { fill: var(--line); } .f-ok { fill: var(--ok); } .f-on { fill: var(--on-accent); }
+.s-line { stroke: var(--line); } .s-acc { stroke: var(--accent); } .s-ink { stroke: var(--ink); } .s-muted { stroke: var(--muted); } .s-on { stroke: var(--on-accent); }
+.fig text { font-family: var(--font-body); font-size: 12px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+.fig text.tm { fill: var(--muted); font-weight: 500; }
+.fig text.tw { fill: var(--on-accent); }
+.fig text.th { font-family: var(--font-display); font-weight: 700; }
+.fig text.tl { font-size: 18px; }
+
+/* Conclusion */
+.end { border-top: 1px solid var(--line); padding-block: 56px 72px; display: grid; gap: 28px; }
+.end h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); font-weight: 700; margin-bottom: 18px; }
+.flow { width: 100%; max-width: 640px; height: auto; display: block; }
+.cta { background: var(--accent); color: var(--on-accent); border-radius: 16px; padding: 24px 28px; font-family: var(--font-display); font-size: clamp(1.15rem, 2.6vw, 1.45rem); line-height: 1.3; font-weight: 700; max-width: 62ch; }
+.cta span { display: block; font-family: var(--font-body); font-weight: 500; font-size: 1rem; margin-top: 8px; opacity: 0.95; }
+.cta .cta-link { display: inline-block; margin-top: 18px; padding: 12px 20px; border-radius: 999px; background: var(--hi); color: #101B33; font: 600 1rem var(--font-body); text-decoration: none; }
+.cta .cta-link:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div>
+    <p class="eyebrow">Social media marketing guide</p>
+    <h1>10 Social Media Tips to Grow Your Brand in <em>2027</em></h1>
+    <p>Social media has become one of the most powerful tools for businesses to build their brand, connect with customers, and increase sales. In 2027, simply posting pictures and videos is not enough. Brands need a smart social media strategy, engaging content, consistency, and strong audience relationships.</p>
+    <p>Whether you are running a small business, a startup, or an established company, the right social media marketing strategy can help you reach more customers and grow your business online.</p>
+    <p>Here are 10 effective social media tips to grow your brand in 2027.</p>
+  </div>
+  <svg class="hero-art" viewBox="0 0 440 320" role="img" aria-label="A rising growth line with reach, trust and sales labels, a like badge and a comment bubble">
+    <rect x="10" y="20" width="420" height="280" rx="20" class="f-surface s-line" stroke-width="1.5"/>
+    <g class="s-line" stroke-width="1"><line x1="30" y1="100" x2="410" y2="100"/><line x1="30" y1="150" x2="410" y2="150"/><line x1="30" y1="200" x2="410" y2="200"/><line x1="30" y1="250" x2="410" y2="250"/></g>
+    <path d="M40 235 L110 210 L170 218 L240 160 L310 130 L390 70 L390 270 L40 270 Z" class="f-accs"/>
+    <polyline points="40,235 110,210 170,218 240,160 310,130 390,70" fill="none" class="s-acc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="390" cy="70" r="8" class="f-hi s-acc" stroke-width="3"/>
+    <g><rect x="30" y="36" width="72" height="26" rx="13" class="f-acc"/><text x="66" y="53" class="tw" style="font-family:var(--font-body);font-size:12px;font-weight:600;fill:var(--on-accent);text-anchor:middle">Reach</text></g>
+    <g><rect x="112" y="36" width="68" height="26" rx="13" class="f-acc"/><text x="146" y="53" style="font-family:var(--font-body);font-size:12px;font-weight:600;fill:var(--on-accent);text-anchor:middle">Trust</text></g>
+    <g><rect x="190" y="36" width="64" height="26" rx="13" class="f-acc"/><text x="222" y="53" style="font-family:var(--font-body);font-size:12px;font-weight:600;fill:var(--on-accent);text-anchor:middle">Sales</text></g>
+    <circle cx="330" cy="176" r="16" class="f-hi"/>
+    <path transform="translate(330 177)" d="M0 7 C-13 -4 -8 -14 0 -8 C8 -14 13 -4 0 7z" class="f-ink"/>
+    <rect x="140" y="238" width="48" height="24" rx="9" class="f-acc"/>
+    <circle cx="154" cy="250" r="2.5" class="f-on"/><circle cx="164" cy="250" r="2.5" class="f-on"/><circle cx="174" cy="250" r="2.5" class="f-on"/>
+  </svg>
+</header>
+
+<nav class="toc" aria-label="The 10 tips">
+  <h2>The 10 tips</h2>
+  <ol>
+    <li><a href="#tip-1"><b>1</b> Understand Your Target Audience</a></li>
+    <li><a href="#tip-2"><b>2</b> Create High-Quality and Valuable Content</a></li>
+    <li><a href="#tip-3"><b>3</b> Use Instagram Reels and Short-Form Videos</a></li>
+    <li><a href="#tip-4"><b>4</b> Maintain Consistent Branding</a></li>
+    <li><a href="#tip-5"><b>5</b> Use the Right Hashtags and Keywords</a></li>
+    <li><a href="#tip-6"><b>6</b> Engage With Your Audience</a></li>
+    <li><a href="#tip-7"><b>7</b> Collaborate With Influencers and Creators</a></li>
+    <li><a href="#tip-8"><b>8</b> Use Social Media Advertising</a></li>
+    <li><a href="#tip-9"><b>9</b> Track Your Social Media Performance</a></li>
+    <li><a href="#tip-10"><b>10</b> Follow Trends and Experiment With New Ideas</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<section class="tip" id="tip-1">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="A customer at the centre of a target, surrounded by age, interests, location and needs">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <circle cx="200" cy="130" r="92" fill="none" class="s-acc" stroke-width="2" stroke-opacity="0.25"/>
+      <circle cx="200" cy="130" r="64" fill="none" class="s-acc" stroke-width="2" stroke-opacity="0.45"/>
+      <circle cx="200" cy="130" r="40" class="f-surface s-acc" stroke-width="3"/>
+      <circle cx="200" cy="118" r="10" class="f-ink"/>
+      <path d="M181 150 a19 19 0 0 1 38 0 z" class="f-ink"/>
+      <g class="s-muted" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+        <line x1="98" y1="56" x2="160" y2="100"/><line x1="290" y1="56" x2="240" y2="100"/>
+        <line x1="118" y1="204" x2="166" y2="162"/><line x1="300" y1="204" x2="236" y2="162"/>
+      </g>
+      <g class="f-surface s-line" stroke-width="1.5">
+        <rect x="34" y="36" width="64" height="28" rx="14"/><rect x="290" y="36" width="76" height="28" rx="14"/>
+        <rect x="34" y="196" width="84" height="28" rx="14"/><rect x="300" y="196" width="66" height="28" rx="14"/>
+      </g>
+      <text x="66" y="54">Age</text><text x="328" y="54">Interests</text>
+      <text x="76" y="214">Location</text><text x="333" y="214">Needs</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">1</span> Understand Your Target Audience</h2>
+    <p>Before creating content, understand who your customers are. Identify their age, interests, location, needs, and online behaviour.</p>
+    <p>When you understand your target audience, you can create content that connects with them and attracts potential customers.</p>
+    <p class="note"><b>Tip:</b> Create content based on your audience's problems, interests, and expectations.</p>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="tip" id="tip-2">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="Four content formats: educational posts, carousels, short videos and customer testimonials">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <g class="f-surface s-line" stroke-width="1.5">
+        <rect x="28" y="28" width="160" height="96" rx="12"/><rect x="212" y="28" width="160" height="96" rx="12"/>
+        <rect x="28" y="136" width="160" height="96" rx="12"/><rect x="212" y="136" width="160" height="96" rx="12"/>
+      </g>
+      <circle cx="108" cy="62" r="17" class="f-hi"/><rect x="101" y="78" width="14" height="7" rx="2" class="f-ink"/>
+      <path d="M101 60 q7 -8 14 0" fill="none" class="s-ink" stroke-width="2" stroke-linecap="round"/>
+      <text x="108" y="110">Educational posts</text>
+      <rect x="256" y="50" width="34" height="36" rx="5" class="f-line"/><rect x="294" y="50" width="34" height="36" rx="5" class="f-line"/>
+      <rect x="274" y="42" width="36" height="46" rx="5" class="f-acc"/><rect x="280" y="52" width="24" height="4" rx="2" class="f-on"/><rect x="280" y="61" width="16" height="3" rx="1.5" class="f-on" fill-opacity="0.7"/>
+      <text x="292" y="110">Carousels</text>
+      <rect x="90" y="148" width="36" height="52" rx="7" class="f-ink"/><polygon points="102,166 102,184 117,175" class="f-hi"/>
+      <text x="108" y="220">Short-form videos</text>
+      <text x="292" y="190" class="th" style="font-size:52px;fill:var(--accent);">&#8220;</text>
+      <text x="292" y="203" style="font-size:13px;fill:var(--hi);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</text>
+      <text x="292" y="222">Testimonials</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">2</span> Create High-Quality and Valuable Content</h2>
+    <p>Content is the foundation of successful social media marketing. Share informative, entertaining, and engaging content that provides value to your followers.</p>
+    <p class="lead">You can create:</p>
+    <ul>
+      <li>Educational posts</li>
+      <li>Informative carousels</li>
+      <li>Short-form videos</li>
+      <li>Customer testimonials</li>
+      <li>Product demonstrations</li>
+      <li>Industry-related tips</li>
+    </ul>
+    <p>Focus on quality rather than simply posting every day.</p>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="tip" id="tip-3">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="A phone playing a short video, with a hook in the first seconds and a clear message">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <rect x="150" y="18" width="100" height="224" rx="18" class="f-ink"/>
+      <rect x="158" y="30" width="84" height="200" rx="12" class="f-acc"/>
+      <circle cx="200" cy="112" r="22" class="f-surface"/><polygon points="193,101 193,123 211,112" class="f-acc"/>
+      <rect x="168" y="204" width="64" height="4" rx="2" class="f-on" fill-opacity="0.35"/><rect x="168" y="204" width="22" height="4" rx="2" class="f-hi"/>
+      <rect x="22" y="88" width="104" height="56" rx="12" class="f-surface s-line" stroke-width="1.5"/>
+      <text x="74" y="112">Hook in the</text><text x="74" y="130">first 3 seconds</text>
+      <rect x="22" y="160" width="104" height="32" rx="16" class="f-surface s-line" stroke-width="1.5"/>
+      <text x="74" y="180">Clear message</text>
+      <g class="s-acc" stroke-width="1.5" stroke-dasharray="4 4"><line x1="126" y1="116" x2="150" y2="116"/><line x1="126" y1="176" x2="150" y2="176"/></g>
+      <path transform="translate(292 96)" d="M0 10 C-20 -5 -11 -22 0 -11 C11 -22 20 -5 0 10z" class="f-hi"/>
+      <rect x="278" y="128" width="30" height="22" rx="7" class="f-surface"/><polygon points="286,150 286,158 294,150" class="f-surface"/>
+      <circle cx="287" cy="139" r="2" class="f-acc"/><circle cx="293" cy="139" r="2" class="f-acc"/><circle cx="299" cy="139" r="2" class="f-acc"/>
+      <path d="M278 176 h30 v26 l-15 -8 l-15 8 z" class="f-surface"/>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">3</span> Use Instagram Reels and Short-Form Videos</h2>
+    <p>Short-form videos are an effective way to grab attention and introduce your brand to new audiences.</p>
+    <p>Create engaging Reels, tutorials, behind-the-scenes videos, product demonstrations, and quick tips.</p>
+    <p>Make your videos interesting from the first few seconds and include a clear message.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="tip" id="tip-4">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="Three platform profiles that share the same colours, logo and layout">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <text x="74" y="28">Instagram</text><text x="200" y="28">Facebook</text><text x="326" y="28">LinkedIn</text>
+      <g>
+        <rect x="24" y="40" width="100" height="148" rx="12" class="f-surface s-line" stroke-width="1.5"/>
+        <rect x="32" y="48" width="84" height="22" rx="6" class="f-acc"/><circle cx="74" cy="92" r="16" class="f-hi"/><circle cx="74" cy="92" r="6" class="f-ink"/>
+        <rect x="42" y="118" width="64" height="6" rx="3" class="f-ink"/><rect x="52" y="132" width="44" height="5" rx="2.5" class="f-line"/><rect x="48" y="152" width="52" height="18" rx="9" class="f-acc"/>
+      </g>
+      <g>
+        <rect x="150" y="40" width="100" height="148" rx="12" class="f-surface s-line" stroke-width="1.5"/>
+        <rect x="158" y="48" width="84" height="22" rx="6" class="f-acc"/><circle cx="200" cy="92" r="16" class="f-hi"/><circle cx="200" cy="92" r="6" class="f-ink"/>
+        <rect x="168" y="118" width="64" height="6" rx="3" class="f-ink"/><rect x="178" y="132" width="44" height="5" rx="2.5" class="f-line"/><rect x="174" y="152" width="52" height="18" rx="9" class="f-acc"/>
+      </g>
+      <g>
+        <rect x="276" y="40" width="100" height="148" rx="12" class="f-surface s-line" stroke-width="1.5"/>
+        <rect x="284" y="48" width="84" height="22" rx="6" class="f-acc"/><circle cx="326" cy="92" r="16" class="f-hi"/><circle cx="326" cy="92" r="6" class="f-ink"/>
+        <rect x="294" y="118" width="64" height="6" rx="3" class="f-ink"/><rect x="304" y="132" width="44" height="5" rx="2.5" class="f-line"/><rect x="300" y="152" width="52" height="18" rx="9" class="f-acc"/>
+      </g>
+      <circle cx="150" cy="212" r="9" class="f-acc"/><circle cx="175" cy="212" r="9" class="f-hi"/><circle cx="200" cy="212" r="9" class="f-ink"/>
+      <circle cx="225" cy="212" r="9" class="f-surface s-line" stroke-width="1.5"/><circle cx="250" cy="212" r="9" class="f-line"/>
+      <text x="200" y="244" class="tm">Same colours, logo and voice everywhere</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">4</span> Maintain Consistent Branding</h2>
+    <p>Your brand should have a recognizable identity across all social media platforms.</p>
+    <p class="lead">Maintain consistency in:</p>
+    <ul>
+      <li>Brand colours</li>
+      <li>Logo placement</li>
+      <li>Fonts and designs</li>
+      <li>Content style</li>
+      <li>Brand voice</li>
+    </ul>
+    <p>Consistent branding helps customers recognize and remember your business.</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="tip" id="tip-5">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="A large hash symbol connected to relevant hashtags such as DigitalMarketing, SEO, BrandGrowth and SocialMediaMarketing">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <circle cx="96" cy="130" r="58" class="f-acc"/>
+      <text x="96" y="158" class="th tw" style="font-size:80px">#</text>
+      <g class="s-acc" stroke-width="1.5" stroke-opacity="0.5" fill="none">
+        <path d="M150 112 L186 60"/><path d="M154 124 L186 104"/><path d="M154 136 L186 148"/><path d="M150 148 L186 192"/>
+      </g>
+      <g class="f-surface s-acc" stroke-width="1.5">
+        <rect x="186" y="44" width="150" height="32" rx="16"/><rect x="186" y="88" width="66" height="32" rx="16"/>
+        <rect x="186" y="132" width="120" height="32" rx="16"/><rect x="186" y="176" width="190" height="32" rx="16"/>
+      </g>
+      <text x="261" y="65">#DigitalMarketing</text><text x="219" y="109">#SEO</text>
+      <text x="246" y="153">#BrandGrowth</text><text x="281" y="197">#SocialMediaMarketing</text>
+      <circle cx="56" cy="222" r="10" fill="none" class="s-ink" stroke-width="2.5"/><line x1="63" y1="229" x2="72" y2="238" class="s-ink" stroke-width="3" stroke-linecap="round"/>
+      <text x="124" y="232" class="tm" style="text-anchor:start">Relevant tags get found</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">5</span> Use the Right Hashtags and Keywords</h2>
+    <p>Hashtags and relevant keywords help organize your content and improve its discoverability.</p>
+    <p>Use keywords related to your industry, products, services, and target audience.</p>
+    <p class="lead">For example, a digital marketing agency can use:</p>
+    <ul class="chips">
+      <li>#DigitalMarketing</li>
+      <li>#SocialMediaMarketing</li>
+      <li>#SEO</li>
+      <li>#BrandGrowth</li>
+      <li>#DigitalMarketingAgency</li>
+    </ul>
+    <p>Avoid using irrelevant hashtags just to increase reach.</p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="tip" id="tip-6">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="A customer comment and a brand reply in a chat, with comments, direct messages and questions marked as needing answers">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <circle cx="52" cy="70" r="18" class="f-surface s-acc" stroke-width="2"/><circle cx="52" cy="65" r="5" class="f-acc"/><path d="M42 81 a10 10 0 0 1 20 0z" class="f-acc"/>
+      <rect x="82" y="46" width="190" height="46" rx="14" class="f-surface s-line" stroke-width="1.5"/>
+      <text x="177" y="74">Does this come in blue?</text>
+      <path transform="translate(300 52)" d="M0 8 C-14 -3 -8 -13 0 -7 C8 -13 14 -3 0 8z" class="f-hi"/>
+      <rect x="128" y="108" width="190" height="46" rx="14" class="f-acc"/>
+      <text x="223" y="136" class="tw">Yes, sending details now!</text>
+      <circle cx="350" cy="131" r="18" class="f-hi"/><circle cx="350" cy="126" r="5" class="f-ink"/><path d="M340 142 a10 10 0 0 1 20 0z" class="f-ink"/>
+      <g class="f-surface s-line" stroke-width="1.5">
+        <rect x="64" y="186" width="84" height="30" rx="15"/><rect x="160" y="186" width="56" height="30" rx="15"/><rect x="228" y="186" width="92" height="30" rx="15"/>
+      </g>
+      <text x="106" y="205">Comments</text><text x="188" y="205">DMs</text><text x="274" y="205">Questions</text>
+      <circle cx="144" cy="188" r="5" class="f-acc"/><circle cx="212" cy="188" r="5" class="f-acc"/><circle cx="316" cy="188" r="5" class="f-acc"/>
+      <text x="200" y="244" class="tm">Reply to every one</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">6</span> Engage With Your Audience</h2>
+    <p>Social media is not just about posting content. It is also about building relationships.</p>
+    <p>Reply to comments, answer direct messages, respond to customer questions, and encourage followers to share their opinions.</p>
+    <p>Building genuine connections can improve customer trust and loyalty.</p>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="tip" id="tip-7">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="A creator with a star badge reaching an audience that matches the brand's customers">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <g class="s-acc" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.7" fill="none">
+        <line x1="184" y1="138" x2="66" y2="192"/><line x1="192" y1="140" x2="134" y2="204"/><line x1="200" y1="142" x2="200" y2="212"/>
+        <line x1="208" y1="140" x2="266" y2="204"/><line x1="216" y1="138" x2="334" y2="192"/>
+      </g>
+      <circle cx="200" cy="108" r="34" class="f-acc"/><circle cx="200" cy="98" r="10" class="f-surface"/><path d="M180 128 a20 20 0 0 1 40 0z" class="f-surface"/>
+      <polygon points="232,72 236,81 246,82 239,89 241,99 232,94 223,99 225,89 218,82 228,81" class="f-hi s-ink" stroke-width="1.5" stroke-linejoin="round"/>
+      <g class="f-accs s-acc" stroke-width="2">
+        <circle cx="62" cy="202" r="12"/><circle cx="132" cy="216" r="12"/><circle cx="200" cy="224" r="12"/><circle cx="268" cy="216" r="12"/><circle cx="338" cy="202" r="12"/>
+      </g>
+      <g class="f-acc"><circle cx="62" cy="199" r="3.5"/><circle cx="132" cy="213" r="3.5"/><circle cx="200" cy="221" r="3.5"/><circle cx="268" cy="213" r="3.5"/><circle cx="338" cy="199" r="3.5"/></g>
+      <g class="f-surface s-line" stroke-width="1.5">
+        <rect x="22" y="44" width="92" height="28" rx="14"/><rect x="22" y="88" width="104" height="28" rx="14"/>
+        <rect x="286" y="44" width="92" height="28" rx="14"/><rect x="298" y="88" width="80" height="28" rx="14"/>
+      </g>
+      <text x="68" y="62">Relevance</text><text x="74" y="106">Engagement</text><text x="332" y="62">Credibility</text><text x="338" y="106">Quality</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">7</span> Collaborate With Influencers and Creators</h2>
+    <p>Influencer marketing can help businesses introduce their products and services to new audiences.</p>
+    <p>Partner with creators whose audience matches your target customers.</p>
+    <p>Choose influencers based on audience relevance, engagement, credibility, and content quality rather than follower count alone.</p>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="tip" id="tip-8">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="An advertising funnel that narrows from reach to website traffic, leads and sales">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <polygon points="50,24 350,24 325,68 75,68" class="f-acc" fill-opacity="0.22"/>
+      <polygon points="81,74 319,74 294,118 106,118" class="f-acc" fill-opacity="0.45"/>
+      <polygon points="112,124 288,124 266,168 134,168" class="f-acc" fill-opacity="0.85"/>
+      <polygon points="140,174 260,174 246,218 154,218" class="f-acc"/>
+      <text x="200" y="51">Reach</text><text x="200" y="101">Website traffic</text>
+      <text x="200" y="151" class="tw">Leads</text><text x="200" y="201" class="tw">Sales</text>
+      <text x="200" y="243" class="tm">Instagram &#183; Facebook &#183; LinkedIn</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">8</span> Use Social Media Advertising</h2>
+    <p>Organic reach is valuable, but paid advertising can help businesses reach specific audiences.</p>
+    <p>Platforms such as Instagram, Facebook, and LinkedIn offer advertising options to promote products and services.</p>
+    <p class="lead">You can use paid campaigns to:</p>
+    <ul>
+      <li>Generate quality leads</li>
+      <li>Increase website traffic</li>
+      <li>Promote products</li>
+      <li>Build brand awareness</li>
+      <li>Increase sales</li>
+    </ul>
+    <p>Always monitor your advertising performance and optimize campaigns based on results.</p>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="tip" id="tip-9">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="A rising bar chart with a trend line, next to reach, engagement and clicks indicators">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <line x1="36" y1="200" x2="272" y2="200" class="s-muted" stroke-width="2"/><line x1="36" y1="40" x2="36" y2="200" class="s-muted" stroke-width="2"/>
+      <g class="f-acc">
+        <rect x="52" y="160" width="24" height="40" rx="3" fill-opacity="0.45"/><rect x="90" y="142" width="24" height="58" rx="3" fill-opacity="0.45"/>
+        <rect x="128" y="148" width="24" height="52" rx="3" fill-opacity="0.45"/><rect x="166" y="116" width="24" height="84" rx="3" fill-opacity="0.7"/>
+        <rect x="204" y="96" width="24" height="104" rx="3" fill-opacity="0.85"/><rect x="242" y="68" width="24" height="132" rx="3"/>
+      </g>
+      <polyline points="64,148 102,130 140,136 178,104 216,84 254,56" fill="none" class="s-ink" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="f-hi s-ink" stroke-width="2"><circle cx="64" cy="148" r="4.5"/><circle cx="102" cy="130" r="4.5"/><circle cx="140" cy="136" r="4.5"/><circle cx="178" cy="104" r="4.5"/><circle cx="216" cy="84" r="4.5"/><circle cx="254" cy="56" r="4.5"/></g>
+      <g class="f-surface s-line" stroke-width="1.5"><rect x="288" y="36" width="92" height="48" rx="10"/><rect x="288" y="96" width="92" height="48" rx="10"/><rect x="288" y="156" width="92" height="48" rx="10"/></g>
+      <text x="300" y="56" style="text-anchor:start">Reach</text><text x="300" y="116" style="text-anchor:start">Engagement</text><text x="300" y="176" style="text-anchor:start">Clicks</text>
+      <g class="f-line"><rect x="300" y="66" width="44" height="6" rx="3"/><rect x="300" y="126" width="44" height="6" rx="3"/><rect x="300" y="186" width="44" height="6" rx="3"/></g>
+      <g class="f-ok"><polygon points="364,70 371,60 378,70"/><polygon points="364,130 371,120 378,130"/><polygon points="364,190 371,180 378,190"/></g>
+      <text x="36" y="236" class="tm" style="text-anchor:start">Example chart</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">9</span> Track Your Social Media Performance</h2>
+    <p>To grow your brand, you need to understand what is working and what is not.</p>
+    <p class="lead">Track important social media metrics such as:</p>
+    <ul>
+      <li>Reach</li>
+      <li>Impressions</li>
+      <li>Engagement rate</li>
+      <li>Follower growth</li>
+      <li>Website clicks</li>
+      <li>Leads and conversions</li>
+    </ul>
+    <p>Use platform analytics and other measurement tools to improve your content strategy.</p>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="tip" id="tip-10">
+  <figure class="fig">
+    <svg viewBox="0 0 400 260" role="img" aria-label="Trends that fit the brand are connected to it with a check mark; off-brand trends are crossed out">
+      <rect width="400" height="260" rx="16" class="f-accs"/>
+      <g fill="none" stroke-width="2"><line x1="140" y1="70" x2="172" y2="106" class="s-acc"/><line x1="268" y1="70" x2="228" y2="106" class="s-acc"/></g>
+      <g class="s-muted" stroke-width="1.5" stroke-dasharray="4 4" fill="none"><line x1="122" y1="196" x2="176" y2="160"/><line x1="276" y1="196" x2="224" y2="160"/><line x1="200" y1="220" x2="200" y2="168"/></g>
+      <g class="s-muted" stroke-width="2" stroke-linecap="round"><line x1="144" y1="174" x2="154" y2="184"/><line x1="154" y1="174" x2="144" y2="184"/><line x1="246" y1="174" x2="256" y2="184"/><line x1="256" y1="174" x2="246" y2="184"/><line x1="195" y1="190" x2="205" y2="200"/><line x1="205" y1="190" x2="195" y2="200"/></g>
+      <circle cx="200" cy="130" r="36" class="f-acc"/>
+      <text x="200" y="126" class="tw">Your</text><text x="200" y="142" class="tw">brand</text>
+      <rect x="24" y="50" width="116" height="30" rx="15" class="f-surface s-acc" stroke-width="2"/>
+      <circle cx="40" cy="65" r="8" class="f-ok"/><path d="M36 65 l3 3 l5 -6" fill="none" class="s-on" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="96" y="69">Reels format</text>
+      <rect x="268" y="50" width="108" height="30" rx="15" class="f-surface s-acc" stroke-width="2"/>
+      <circle cx="284" cy="65" r="8" class="f-ok"/><path d="M280 65 l3 3 l5 -6" fill="none" class="s-on" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="336" y="69">Story polls</text>
+      <g fill="none" class="s-muted" stroke-width="1.5" stroke-dasharray="4 4">
+        <rect x="30" y="196" width="92" height="28" rx="14"/><rect x="276" y="196" width="92" height="28" rx="14"/><rect x="150" y="222" width="100" height="28" rx="14"/>
+      </g>
+      <text x="76" y="214" class="tm">Viral meme</text><text x="322" y="214" class="tm">Random fad</text><text x="200" y="240" class="tm">Off-brand</text>
+    </svg>
+  </figure>
+  <div class="copy">
+    <h2><span class="num">10</span> Follow Trends and Experiment With New Ideas</h2>
+    <p>Social media trends change frequently. Keep learning about new content formats, platform features, and audience preferences.</p>
+    <p>Experiment with different content styles, trending topics, interactive stories, and creative campaigns.</p>
+    <p>However, do not follow every trend. Choose trends that match your brand identity and business goals.</p>
+  </div>
+</section>
+
+<!-- Conclusion -->
+<section class="end">
+  <svg class="flow" viewBox="0 0 600 130" role="img" aria-label="Followers become trust, and trust becomes loyal customers">
+    <circle cx="100" cy="55" r="32" class="f-accs s-acc" stroke-width="2"/>
+    <circle cx="100" cy="46" r="7" class="f-acc"/><path d="M86 68 a14 14 0 0 1 28 0z" class="f-acc"/>
+    <line x1="136" y1="55" x2="254" y2="55" class="s-acc" stroke-width="3" stroke-linecap="round"/><polygon points="254,48 267,55 254,62" class="f-acc"/>
+    <circle cx="300" cy="55" r="32" class="f-acc"/>
+    <path transform="translate(300 57) scale(1.9)" d="M0 8 C-14 -3 -8 -13 0 -7 C8 -13 14 -3 0 8z" class="f-on"/>
+    <line x1="336" y1="55" x2="454" y2="55" class="s-acc" stroke-width="3" stroke-linecap="round"/><polygon points="454,48 467,55 454,62" class="f-acc"/>
+    <circle cx="500" cy="55" r="32" class="f-hi"/>
+    <polygon points="500,36 505,48 518,49 508,58 511,71 500,64 489,71 492,58 482,49 495,48" class="f-ink"/>
+    <text x="100" y="116" class="tl">Followers</text><text x="300" y="116" class="tl">Trust</text><text x="500" y="116" class="tl">Loyal customers</text>
+  </svg>
+  <div class="copy">
+    <h2>Conclusion</h2>
+    <p>Growing your brand on social media in 2027 requires creativity, consistency, audience engagement, and the right marketing strategy.</p>
+    <p>By understanding your audience, creating valuable content, using short-form videos, collaborating with creators, and tracking performance, you can build a strong online presence.</p>
+    <p>Remember, successful social media marketing is not just about gaining followers. It is about building trust, creating meaningful connections, and turning your audience into loyal customers.</p>
+  </div>
+  <div class="cta">Ready to grow your brand online?<span>Start implementing these 10 social media tips today and take your business to the next level!</span><a class="cta-link" href="https://marketkapchur.com/" target="_blank" rel="noopener">Visit marketkapchur.com</a></div>
+</section>
+
+</div>
+</body>
+</html>
